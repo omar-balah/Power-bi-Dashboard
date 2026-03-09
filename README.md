@@ -1,4 +1,4 @@
-# Power BI Dashboard Project
+# Power BI & Excel Dashboard Project
 
 ## Project Overview
 This project is a dashboard created using Power BI to analyze sales data.
